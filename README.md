@@ -6,10 +6,9 @@
 
 ## About Me
 
-I'm a Software Engineer at Accredify, with experience developing full-stack applications for government and commercial clients, and a strong focus on backend engineering.
+I'm a Software Engineer at Accredify, developing and maintaining full-stack applications for government and commercial clients. My primary focus is backend engineering, complemented by experience in frontend development.
 
-My experience spans application design, REST APIs, system integration, asynchronous processing, database optimisation, frontend development and cloud-based application delivery.
-
+My experience spans application design, REST APIs, system integration, asynchronous processing, database optimisation and cloud-based application delivery.
 
 ## Engineering Focus
 
@@ -37,7 +36,7 @@ My experience spans application design, REST APIs, system integration, asynchron
   <tr>
     <td width="50%" valign="top">
       <img src="assets/engineering/cloud.svg" alt="Cloud Applications icon" width="28" height="28" align="absmiddle" />&nbsp; <strong>Cloud Applications</strong><br />
-      Cloud-based applications and serverless processing
+      Cloud services and serverless processing
     </td>
     <td width="50%" valign="top">
       <img src="assets/engineering/shield-check.svg" alt="Software Quality and Reliability icon" width="28" height="28" align="absmiddle" />&nbsp; <strong>Software Quality &amp; Reliability</strong><br />
@@ -96,7 +95,7 @@ Designed and developed a reusable serverless PDF generation service, integrating
 
 Improved application performance through database indexing, query optimisation and batched data processing. Investigated and resolved application bugs and performance bottlenecks to improve system reliability.
 
-*MySQL · Laravel · k6*
+*MySQL · Laravel · AWS CloudWatch · k6*
 
 ### <img src="assets/engineering/shield-check.svg" width="24" height="24" alt="" /> Government Cloud Application Development
 
