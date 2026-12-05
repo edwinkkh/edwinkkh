@@ -41,7 +41,7 @@ My experience spans application design, REST APIs, system integration, asynchron
     </td>
     <td width="50%" valign="top">
       <img src="assets/engineering/shield-check.svg" alt="Software Quality and Reliability icon" width="28" height="28" align="absmiddle" />&nbsp; <strong>Software Quality &amp; Reliability</strong><br />
-      Testing, CI/CD, security and application modernisation
+   Testing, CI/CD, security and modernisation
     </td>
   </tr>
 </table>
@@ -78,36 +78,42 @@ My experience spans application design, REST APIs, system integration, asynchron
 ![SonarQube](assets/tech-stack/sonarqube.svg)
 ![Loki](assets/tech-stack/loki.svg)
 
-## Selected Engineering Contributions
+## Engineering Contributions
 
-<img src="assets/engineering/workflow.svg" width="22" height="22" align="absmiddle" alt="" />&nbsp; **API Development & System Integration**
+### <img src="assets/engineering/workflow.svg" width="24" height="24" alt="" /> API Development & System Integration
 
-Developed REST APIs and external system integrations, supporting asynchronous processing, data transformation and application-level error handling.  
-*Technologies: Laravel · REST APIs · MySQL*
+Developed REST APIs and external system integrations, supporting asynchronous processing, data transformation and application-level error handling.
 
-<img src="assets/engineering/cloud.svg" width="22" height="22" align="absmiddle" alt="" />&nbsp; **Serverless Document Generation**
+*Laravel · REST APIs · MySQL*
 
-Designed and developed a reusable serverless PDF generation service, integrating cloud services with background processing workflows. The service was reused across multiple projects.  
-*Technologies: AWS Lambda · Puppeteer · Amazon S3*
+### <img src="assets/engineering/cloud.svg" width="24" height="24" alt="" /> Serverless Document Generation
 
-<img src="assets/engineering/database.svg" width="22" height="22" align="absmiddle" alt="" />&nbsp; **Database & Application Performance**
+Designed and developed a reusable serverless PDF generation service, integrating cloud services with background processing workflows. The service was reused across multiple projects.
 
-Improved application performance through database indexing, query optimisation, batched data processing and technical investigations. Resolved issues affecting report generation and application responsiveness.  
-*Technologies: MySQL · Laravel · k6*
+*AWS Lambda · Puppeteer · Amazon S3*
 
-<img src="assets/engineering/shield-check.svg" width="22" height="22" align="absmiddle" alt="" />&nbsp; **Government Cloud Application Development**
+### <img src="assets/engineering/database.svg" width="24" height="24" alt="" /> Application Performance & Reliability
 
-Contributed to the development and delivery of government cloud applications, including automated testing, CI/CD configuration and application-level security remediation, in collaboration with DevOps engineers.  
-*Technologies: AWS · GitLab CI/CD · PHPUnit*
+Improved application performance through database indexing, query optimisation and batched data processing. Investigated and resolved application bugs and performance bottlenecks to improve system reliability.
 
-<img src="assets/engineering/scan-eye.svg" width="22" height="22" align="absmiddle" alt="" />&nbsp; **Automated Visual Regression Testing**
+*MySQL · Laravel · k6*
 
-Designed and implemented automated visual regression testing to detect unintended changes in digital document templates and reduce reliance on manual visual checks.  
-*Technologies: React · Loki · GitHub Actions*
+### <img src="assets/engineering/shield-check.svg" width="24" height="24" alt="" /> Government Cloud Application Development
 
-<img src="assets/engineering/wrench.svg" width="22" height="22" align="absmiddle" alt="" />&nbsp; **Application Modernisation**
+Contributed to the development and delivery of government cloud applications, including automated testing, CI/CD configuration and application-level security remediation, in collaboration with DevOps engineers.
 
-Upgraded existing Laravel applications, addressing dependency compatibility, framework changes and regression testing.  
-*Technologies: PHP · Laravel · Composer*
+*AWS · GitLab CI/CD · PHPUnit*
+
+### <img src="assets/engineering/scan-eye.svg" width="24" height="24" alt="" /> Automated Visual Regression Testing
+
+Designed and implemented automated visual regression testing to detect unintended changes in digital document templates and reduce reliance on manual visual checks.
+
+*React · Loki · GitHub Actions*
+
+### <img src="assets/engineering/wrench.svg" width="24" height="24" alt="" /> Application Modernisation
+
+Upgraded existing Laravel applications, addressing dependency compatibility, framework changes and regression testing.
+
+*PHP · Laravel · Composer*
 
 
